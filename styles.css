@@ -1,0 +1,76 @@
+body{
+  font-family: 'Segeo UI', sans-sarif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+  background-color: #fdf6f9;
+  color: #333;
+}
+#navbar{
+  position: fixed;
+  top:0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background-color: #fce4ec;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 1px solid #e0c3fc;
+
+}
+#navbar h2{
+  font-size: 20px;
+  color: #6a1b9a;
+  margin-bottom: 10px;
+
+}
+.nav-link{
+  display: block;
+  margin: 10px 0;
+  color: #6a1b9a;
+  text-decoration: none;
+  font-weight: bold;
+}
+.nav-link:hover{
+  text-decoration: underline;
+}
+#main-doc{
+  margin-left: 270px;
+  padding: 30px 40px; 
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.05);
+
+}
+.main-section{
+  margin-bottom: 40px;
+}
+.main-section h2{
+  color: #1457;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+pre{
+  background-color: #f3e5f5;
+  padding: 10px;
+  border-left: 4px solid #ce93d8;
+  overflow-x: auto;
+}
+@media (max-width:600px){
+  #navbar{
+    position:static;
+    width:100%;
+    height:auto;
+    border-right: none;
+    border-bottom: 2px solid #e1bee7;
+  }
+  #main-doc{
+    margin-left: 0;
+    padding: 20px;
+    box-shadow: none;
+  }
+  .main-section h2{
+    font-size: 20px;
+  }
+  body{
+    font-size:16px;
+  }
+  }
